@@ -1,0 +1,55 @@
+{
+  "run_id": "demo-run-20240115-001",
+  "run_date": "2024-01-15T10:30:00Z",
+  "total_duration_seconds": 247.5,
+  "llm_enabled": true,
+  "total_requirements": 20,
+  "duplicates_found": 3,
+  "graph_nodes": 35,
+  "alerts_count": 8,
+  "step_durations": {
+    "import": 5.2,
+    "preprocess": 12.8,
+    "dedup": 85.3,
+    "graph": 98.7,
+    "graphrag": 42.1,
+    "export": 3.4
+  },
+  "preprocessing": {
+    "rules_applied": 5,
+    "fields_normalized": 7,
+    "html_cleaned": 20,
+    "nulls_handled": 8
+  },
+  "deduplication": {
+    "methods_used": ["semantic_similarity", "embedding_cosine"],
+    "threshold": 0.75,
+    "pairs_generated": 15,
+    "duplicates_identified": 3,
+    "potential_duplicates": 4
+  },
+  "graph_build": {
+    "nodes_created": 35,
+    "relationships_created": 58,
+    "build_time_seconds": 98.7
+  },
+  "observability": {
+    "total_tokens": 125000,
+    "estimated_cost": 0.3750,
+    "json_parse_errors": 3,
+    "fallback_count": 2,
+    "token_breakdown": {
+      "dedup": 45000,
+      "graphrag": 75000,
+      "other": 5000
+    },
+    "error_types": {
+      "json_decode_error": 2,
+      "timeout": 1
+    },
+    "fallback_reasons": {
+      "invalid_json": 1,
+      "low_confidence": 1
+    }
+  }
+}
