@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deduplication Report - Sample Project</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1f77b4;
+            border-bottom: 3px solid #1f77b4;
+            padding-bottom: 10px;
+        }
+        .duplicate {
+            background-color: #ffe6e6;
+            border-left: 4px solid #dc3545;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        .potential {
+            background-color: #fff9e6;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        .score {
+            font-weight: bold;
+            color: #1f77b4;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Deduplication Report - Sample Project</h1>
+        <p><strong>Generated:</strong> 2024-01-15 10:31:42</p>
+        
+        <h2>Summary</h2>
+        <p><strong>Total Pairs Analyzed:</strong> 15</p>
+        <p><strong>Duplicates Found:</strong> 1</p>
+        <p><strong>Potential Duplicates:</strong> 3</p>
+        
+        <h2>High-Confidence Duplicates</h2>
+        <div class="duplicate">
+            <h3>REQ-001 ↔ REQ-008</h3>
+            <p><strong>Score:</strong> <span class="score">0.92</span></p>
+            <p><strong>Method:</strong> semantic_similarity</p>
+            <p><strong>Explanation:</strong> Both requirements describe user authentication with very similar wording and intent.</p>
+        </div>
+        
+        <h2>Potential Duplicates</h2>
+        <div class="potential">
+            <h3>REQ-003 ↔ REQ-001</h3>
+            <p><strong>Score:</strong> <span class="score">0.78</span></p>
+            <p><strong>Explanation:</strong> REQ-003 describes login which is part of authentication in REQ-001 but less comprehensive.</p>
+        </div>
+        <div class="potential">
+            <h3>REQ-001 ↔ REQ-003</h3>
+            <p><strong>Score:</strong> <span class="score">0.82</span></p>
+            <p><strong>Method:</strong> embedding_cosine</p>
+            <p><strong>Explanation:</strong> Login functionality is a subset of authentication system capabilities.</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+key,summary,description,status,type,issueType,assignee,folder_path
+REQ-001,User authentication system,The system shall provide secure user authentication with username and password. Support for multi-factor authentication is required.,In Progress,Requirement,Requirement,john.doe,Feature A/Security
+REQ-002,Password encryption,All user passwords must be encrypted using industry-standard encryption algorithms (AES-256 or better).,In Progress,Requirement,Requirement,john.doe,Feature A/Security
+REQ-003,User login functionality,System must allow users to log in using their credentials,To Do,Requirement,Requirement,jane.smith,Feature A/Security
+REQ-004,Dashboard display,The main dashboard shall display key metrics and analytics for the user.,In Progress,Requirement,Requirement,jane.smith,Feature B/UI
+REQ-005,Real-time data updates,Dashboard must refresh automatically every 30 seconds to show real-time data.,To Do,Requirement,Requirement,bob.jones,Feature B/UI
+REQ-006,User profile management,Users shall be able to view and edit their profile information including name email and preferences.,Done,Requirement,Requirement,alice.brown,Feature C/User Management
+REQ-007,Profile picture upload,System must support profile picture uploads in JPG PNG formats with max size 5MB.,To Do,Requirement,Requirement,alice.brown,Feature C/User Management
+REQ-008,Secure authentication,The application must implement secure user authentication mechanisms.,In Progress,Requirement,Requirement,john.doe,Feature A/Security
+REQ-009,Data export functionality,Users shall be able to export their data in CSV and PDF formats.,In Progress,Requirement,Requirement,bob.jones,Feature D/Export
+REQ-010,Report generation,System must generate comprehensive reports based on user-selected criteria.,To Do,Requirement,Requirement,bob.jones,Feature D/Export
+REQ-011,Email notifications,Users must receive email notifications for important events and updates.,Done,Requirement,Requirement,jane.smith,Feature E/Notifications
+REQ-012,Notification preferences,Users can configure which notifications they want to receive.,To Do,Requirement,Requirement,jane.smith,Feature E/Notifications
+REQ-013,API rate limiting,The API shall implement rate limiting to prevent abuse (max 100 requests per minute).,In Progress,Requirement,Requirement,john.doe,Feature F/API
+REQ-014,API authentication,All API endpoints must require authentication using API keys or OAuth tokens.,In Progress,Requirement,Requirement,john.doe,Feature F/API
+REQ-015,Search functionality,The system shall provide full-text search across all user data.,To Do,Requirement,Requirement,alice.brown,Feature G/Search
+REQ-016,Advanced search filters,Search must support filtering by date range status and category.,To Do,Requirement,Requirement,alice.brown,Feature G/Search
+REQ-017,Performance requirements,All pages must load within 2 seconds under normal load conditions.,In Progress,Non-functional,NFR,bob.jones,Technical/Performance
+REQ-018,Scalability,System must support at least 10000 concurrent users.,In Progress,Non-functional,NFR,bob.jones,Technical/Performance
+REQ-019,Data backup,Automated daily backups of all user data must be performed.,Done,Requirement,Requirement,john.doe,Technical/Operations
+REQ-020,Disaster recovery,System must have a disaster recovery plan with RTO of 4 hours.,To Do,Requirement,Requirement,john.doe,Technical/Operations

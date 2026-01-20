@@ -1,0 +1,65 @@
+{
+  "total_nodes": 35,
+  "total_relationships": 58,
+  "node_labels_count": 3,
+  "relationship_types_count": 5,
+  "node_labels": {
+    "Requirement": 20,
+    "Folder": 10,
+    "User": 5
+  },
+  "relationship_types": {
+    "BELONGS_TO": 20,
+    "ASSIGNED_TO": 20,
+    "DUPLICATES": 3,
+    "DEPENDS_ON": 8,
+    "RELATED_TO": 7
+  },
+  "folder_stats": {
+    "Feature A/Security": {
+      "requirements": 4,
+      "internal_links": 3,
+      "external_links": 1
+    },
+    "Feature B/UI": {
+      "requirements": 2,
+      "internal_links": 1,
+      "external_links": 0
+    },
+    "Feature C/User Management": {
+      "requirements": 2,
+      "internal_links": 1,
+      "external_links": 1
+    },
+    "Feature D/Export": {
+      "requirements": 2,
+      "internal_links": 1,
+      "external_links": 1
+    },
+    "Feature E/Notifications": {
+      "requirements": 2,
+      "internal_links": 1,
+      "external_links": 0
+    },
+    "Feature F/API": {
+      "requirements": 2,
+      "internal_links": 1,
+      "external_links": 2
+    },
+    "Feature G/Search": {
+      "requirements": 2,
+      "internal_links": 1,
+      "external_links": 1
+    },
+    "Technical/Performance": {
+      "requirements": 2,
+      "internal_links": 1,
+      "external_links": 2
+    },
+    "Technical/Operations": {
+      "requirements": 2,
+      "internal_links": 1,
+      "external_links": 0
+    }
+  }
+}

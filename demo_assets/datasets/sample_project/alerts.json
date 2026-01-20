@@ -1,0 +1,98 @@
+[
+  {
+    "severity": "high",
+    "category": "conflict",
+    "entity": "API Authentication",
+    "involved_requirements": ["REQ-013", "REQ-014"],
+    "verdict": {
+      "decision": "potential_conflict",
+      "confidence": 0.75,
+      "reasoning": "REQ-013 specifies rate limiting of 100 requests/min, but REQ-014 requires authentication which may impact performance. The rate limit may need adjustment for authenticated vs unauthenticated requests."
+    },
+    "recommendation": "Clarify whether rate limiting applies before or after authentication, and specify different limits for authenticated users."
+  },
+  {
+    "severity": "critical",
+    "category": "missing_dependency",
+    "entity": "User Authentication Flow",
+    "involved_requirements": ["REQ-003", "REQ-006"],
+    "verdict": {
+      "decision": "missing_dependency",
+      "confidence": 0.88,
+      "reasoning": "REQ-006 describes profile management but there's no explicit dependency on REQ-003 (login). Users cannot manage profiles without being logged in first."
+    },
+    "recommendation": "Add explicit dependency: REQ-006 DEPENDS_ON REQ-003. Ensure login is completed before profile management is accessible."
+  },
+  {
+    "severity": "medium",
+    "category": "coherence",
+    "entity": "Dashboard Requirements",
+    "involved_requirements": ["REQ-004", "REQ-005", "REQ-017"],
+    "verdict": {
+      "decision": "coherence_issue",
+      "confidence": 0.70,
+      "reasoning": "REQ-005 requires dashboard refresh every 30 seconds and REQ-017 requires page loads within 2 seconds. Frequent auto-refresh may conflict with performance requirements if data fetching is slow."
+    },
+    "recommendation": "Consider implementing incremental updates or WebSocket connections instead of full page refresh to maintain performance."
+  },
+  {
+    "severity": "high",
+    "category": "missing_dependency",
+    "entity": "Notification System",
+    "involved_requirements": ["REQ-011", "REQ-012"],
+    "verdict": {
+      "decision": "incomplete_specification",
+      "confidence": 0.82,
+      "reasoning": "REQ-012 allows configuration of notification preferences, but there's no requirement specifying default notification settings for new users."
+    },
+    "recommendation": "Add a requirement specifying default notification settings for new user accounts."
+  },
+  {
+    "severity": "medium",
+    "category": "conflict",
+    "entity": "Data Export",
+    "involved_requirements": ["REQ-009", "REQ-017"],
+    "verdict": {
+      "decision": "potential_performance_conflict",
+      "confidence": 0.65,
+      "reasoning": "Exporting large datasets to PDF format may take longer than 2 seconds required by REQ-017, especially under load."
+    },
+    "recommendation": "Consider async export processing for large datasets with email notification on completion, or exclude export operations from the 2-second load time requirement."
+  },
+  {
+    "severity": "low",
+    "category": "coherence",
+    "entity": "Search Functionality",
+    "involved_requirements": ["REQ-015", "REQ-016", "REQ-017"],
+    "verdict": {
+      "decision": "coherence_verified",
+      "confidence": 0.80,
+      "reasoning": "Search requirements are well-structured with basic search in REQ-015 and advanced filters in REQ-016. Both should be achievable within performance requirements of REQ-017 with proper indexing."
+    },
+    "recommendation": "Ensure database indexes are properly configured for search fields to meet performance requirements."
+  },
+  {
+    "severity": "critical",
+    "category": "missing_dependency",
+    "entity": "Security Infrastructure",
+    "involved_requirements": ["REQ-002", "REQ-001"],
+    "verdict": {
+      "decision": "dependency_missing",
+      "confidence": 0.92,
+      "reasoning": "REQ-002 requires password encryption but doesn't explicitly depend on REQ-001 authentication system. Password encryption is meaningless without an authentication system."
+    },
+    "recommendation": "Add explicit dependency: REQ-002 DEPENDS_ON REQ-001."
+  },
+  {
+    "severity": "high",
+    "category": "conflict",
+    "entity": "Scalability vs Performance",
+    "involved_requirements": ["REQ-017", "REQ-018"],
+    "verdict": {
+      "decision": "resource_conflict",
+      "confidence": 0.77,
+      "reasoning": "REQ-18 requires support for 10,000 concurrent users while REQ-17 requires 2-second page loads. Meeting both may require significant infrastructure investment."
+    },
+    "recommendation": "Conduct performance testing to validate that 2-second load times can be maintained with 10,000 concurrent users. May need to adjust thresholds or add infrastructure requirements."
+  }
+]
